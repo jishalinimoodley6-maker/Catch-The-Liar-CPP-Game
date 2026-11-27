@@ -1,0 +1,4 @@
+s|Easy|5|50
+Detective Larry|Medium|4|40
+Detective Sally|Hard|5|50
+Detective Dean|Easy|3|30
